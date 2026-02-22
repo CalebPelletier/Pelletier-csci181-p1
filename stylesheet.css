@@ -1,0 +1,166 @@
+body {
+    font-family: Helvetica;
+    background-color: aqua;
+    font-weight: 1000;
+    min-height: 100%;
+    min-width: none;
+}
+
+#background-video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+    padding: 1%;
+    max-width: 100%;
+}
+
+.top-buttons {
+    border-radius: 60%;
+    color: rgb(0, 0, 0);
+    background-color: rgb(248, 151, 72);
+    border: 0;
+    font-size: 19px;
+    font-weight: 1000;
+    height: 50px;
+    width: 89px;
+    scale: calc(1);
+    line-height: .8;
+    letter-spacing: -1px;
+    padding: 12px;
+    margin-bottom: -1.7%;
+}
+
+.top-buttons:hover {
+    color: rgb(248, 151, 72);
+    background-color: black;
+    cursor: pointer;
+}
+
+#listen-btn {
+    border-radius: 60%;
+    color: rgb(0, 0, 0);
+    background-color: rgb(248, 151, 72);
+    border: 0;
+    font-size: 14px;
+    font-weight: 1000;
+    height: 50px;
+    width: 85px;
+    scale: calc(1);
+    line-height: .8;
+    letter-spacing: -1px;
+    position: relative;
+    justify-content: center;
+    top: 27.9rem;
+    left: 56.3rem;
+    transition-delay: .04s;
+}
+
+#listen-btn:hover {
+    color: rgb(248, 151, 72);
+    background-color: black;
+    cursor: pointer;
+    transition-delay: .04s;
+}
+
+.dracula-btn {
+    border-radius: 60%;
+    color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+    border: 0;
+    font-size: 14px;
+    font-weight: 1000;
+    height: 67px;
+    width: 94px;
+    scale: calc(1);
+    line-height: .8;
+    letter-spacing: -1px;
+    position: relative;
+    top: 22.9rem;
+    left: 56.6rem;
+    margin-bottom: -2rem;
+}
+
+.dracula-btn:hover {
+    cursor: pointer;
+}
+
+.manage-cookies-btn {
+    background-color: rgba(0, 0, 0, 0);
+    color: none;
+    border: none;
+    border-radius: 1000%;
+    position: fixed;
+    top: 93.5%;
+    width:0px;
+    height:0px;
+    left: .65%;
+}
+
+.manage-cookies-img {
+    border-radius: 1000%;
+    width:50px;
+    height:50px;
+    top: 50rem;
+    object-fit: cover;
+}
+
+.manage-cookies-btn:hover {
+    cursor: pointer;
+}
+
+#main-name {
+    text-align: center;
+    color: white;
+    font-size: 54.2px;
+    letter-spacing: -1px;
+    line-height: 48px;
+}
+
+#deadbeat-text {
+    display: flex;
+    position: relative ;
+    top: 34.5rem;
+    justify-content: center;
+    color: white;
+    font-weight: 1000;
+    font-size: 34px;
+}
+
+#outnow-text {
+    display: flex;
+    position: relative;
+    top: 32.5rem;
+    justify-content: center;
+    color: white;
+    font-weight: 750;
+    font-size: 21px;
+    margin-bottom: 2rem;
+}
+
+#footer-style {
+    text-align: center;
+    font-weight: 500;
+    color: white;
+    font-size: 11px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 32rem;
+}
+
+#footer-style div {
+    text-align: center;
+    font-weight: 500;
+    color: white;
+    margin-top: -.5rem;
+    font-size: 11px;
+    font-family: 'Times New Roman', Times, serif;
+}
