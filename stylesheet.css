@@ -3,7 +3,15 @@ body {
     background-color: aqua;
     font-weight: 1000;
     min-height: 100%;
-    min-width: none;
+    max-width: 100%;
+}
+
+section {
+    display: block;
+}
+
+footer {
+    display: block;
 }
 
 #background-video {
@@ -14,6 +22,15 @@ body {
     min-height: 100%;
     z-index: -1;
     object-fit: cover;
+}
+
+#listen-now {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 99.3%;
+    text-align: center;
+    margin-bottom: 40px;
 }
 
 .container {
@@ -59,10 +76,9 @@ body {
     line-height: .8;
     letter-spacing: -1px;
     position: relative;
-    justify-content: center;
-    top: 27.9rem;
-    left: 56.3rem;
     transition-delay: .04s;
+    top: 5.2rem;
+    left: .5rem;
 }
 
 #listen-btn:hover {
@@ -85,9 +101,8 @@ body {
     line-height: .8;
     letter-spacing: -1px;
     position: relative;
-    top: 22.9rem;
-    left: 56.6rem;
-    margin-bottom: -2rem;
+    left: 6.5rem;
+    top: -6.3rem;
 }
 
 .dracula-btn:hover {
@@ -129,38 +144,40 @@ body {
 #deadbeat-text {
     display: flex;
     position: relative ;
-    top: 34.5rem;
     justify-content: center;
     color: white;
     font-weight: 1000;
     font-size: 34px;
+    top: 8.14rem;
+    left: .6rem;
 }
 
 #outnow-text {
     display: flex;
     position: relative;
-    top: 32.5rem;
     justify-content: center;
     color: white;
     font-weight: 750;
     font-size: 21px;
-    margin-bottom: 2rem;
+    top: 6rem;
+    left: .4rem;
 }
 
 #footer-style {
     text-align: center;
+    position: relative;
     font-weight: 500;
     color: white;
     font-size: 11px;
     font-family: 'Times New Roman', Times, serif;
-    margin-top: 32rem;
+    margin-top: 48rem;
 }
 
 #footer-style div {
     text-align: center;
+    position: relative;
     font-weight: 500;
     color: white;
-    margin-top: -.5rem;
     font-size: 11px;
     font-family: 'Times New Roman', Times, serif;
 }
